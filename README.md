@@ -2,7 +2,7 @@
  
 Use Visual Studio Code before starting
 
-To create a project or create a new folder, go to Files => Open Folder
+Go to Files => Open Folder
 
 Then, click "New Folder" to create a new folder with any name you want (ex. CloneTest), click your created folder and click "Select Folder" to select the folder you created
 

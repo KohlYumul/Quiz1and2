@@ -8,6 +8,8 @@ Then, click "New Folder" to create a new folder with any name you want (ex. Clon
 
 #Cloning instructions
 
+Note: If you open terminal and you see a pop up, click "Trust Folder & Continue"
+
 1. Open the terminal and clone the project by typing this command
 
 ```

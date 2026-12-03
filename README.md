@@ -2,9 +2,9 @@
  
 Use Visual Studio Code before starting
 
-Go to Files=>Open Folder
+Go to Files => Open Folder
 
-Then, create a new folder with any name you want (ex. CloneTest)
+Then, click "New Folder" to create a new folder with any name you want (ex. CloneTest), click your created folder and click "Select Folder" to select the folder you created
 
 #Cloning instructions
 

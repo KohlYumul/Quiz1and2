@@ -1,16 +1,42 @@
-# React + Vite
+﻿# Quiz1and2 - KapeCraft Website Concept
+ 
+Use Visual Studio Code before starting
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Go to Files=>Open Folder
 
-Currently, two official plugins are available:
+Then, create a new folder with any name you want (ex. CloneTest)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+#Cloning instructions
 
-## React Compiler
+1. Open the terminal and clone the project by typing this command
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+git clone https://github.com/KohlYumul/Quiz1and2
+```
+2. Then change directory
 
-## Expanding the Oxlint configuration
+```
+cd Quiz1and2
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+3. Install npm package
+
+```
+npm install
+```
+
+4. Then run the server (click the link "http://localhost:5173/" after typing the command
+
+```
+npm run dev
+```
+
+# Feel free to explore the page
+
+Home is where you can see the introduction, some products, and introduction of the persons involved in the business.
+
+Coffee & Gear is the product listings page with product details in it.
+
+Wholesale & Contact page is where you apply or send your concerns.
+
+ 

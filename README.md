@@ -39,4 +39,9 @@ Coffee & Gear is the product listings page with product details in it.
 
 Wholesale & Contact page is where you apply or send your concerns.
 
+# Reason of website improvement
+
+The existing website requires improvement since the navigation between pages takes place by reloading the entire page, which results in slow operation; the website has inconsistent mobile responsiveness on small smartphone displays; it does not feature an introduction of the company and its team on the landing page. In addition, the website features a static list of products that cannot be filtered or customized in real time, a formless contact form where users can only fill out their names and contact information instead of submitting a request for a quote, and an obsolete visual hierarchy.
+
+
  

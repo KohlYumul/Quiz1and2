@@ -25,7 +25,7 @@ cd Quiz1and2
 npm install
 ```
 
-4. Then run the server (click the link "http://localhost:5173/" after typing the command
+4. Then run the server (click the link "http://localhost:5173/" after typing the command)
 
 ```
 npm run dev
